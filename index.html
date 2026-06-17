@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Physics Test Result</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.31/jspdf.plugin.autotable.min.js"></script>
+
+</head>
+
+<body>
+
+
+<div class="container">
+
+
+<h1>Physics Test Result</h1>
+
+
+<select id="className">
+
+<option>Select Class</option>
+<option>9th Boys</option>
+<option>9th Girls</option>
+<option>10th Boys</option>
+<option>10th Girls</option>
+
+</select>
+
+
+<select id="optionBox" onchange="chooseOption()">
+
+<option>Select Option</option>
+
+<option value="new">
+New List
+</option>
+
+<option value="import">
+Import List
+</option>
+
+
+</select>
+
+
+
+
+<div id="newBox">
+
+
+<input id="listName" placeholder="List Name">
+
+
+<button onclick="createList()">
+Create List
+</button>
+
+
+</div>
+
+
+
+
+<div id="testArea" style="display:none">
+
+
+<h3 id="title"></h3>
+
+
+<input id="testNo" placeholder="Test Number">
+
+<input type="date" id="date">
+
+<input id="total" placeholder="Total Marks">
+
+
+<button onclick="addTest()">
+Add Test
+</button>
+
+
+
+<br>
+
+
+<button onclick="addStudent()">
++ Add Student
+</button>
+
+
+
+<table id="table">
+
+<thead>
+
+<tr id="head">
+
+<th>Name</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="body">
+
+
+</tbody>
+
+
+</table>
+
+
+<button onclick="saveData()">
+Save List
+</button>
+
+
+<button onclick="pdf()">
+Download PDF
+</button>
+
+
+</div>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+
+</body>
+</html>

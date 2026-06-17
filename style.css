@@ -1,0 +1,79 @@
+body{
+
+  font-family:Arial;
+  background:#eef3ff;
+  padding:20px;
+  
+  }
+  
+  
+  .container{
+  
+  max-width:900px;
+  margin:auto;
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 0 15px #aaa;
+  
+  }
+  
+  
+  h1{
+  
+  text-align:center;
+  
+  }
+  
+  
+  input,select,button{
+  
+  width:100%;
+  padding:10px;
+  margin-top:10px;
+  
+  }
+  
+  
+  button{
+  
+  background:#2878f0;
+  color:white;
+  border:0;
+  border-radius:6px;
+  
+  }
+  
+  
+  table{
+  
+  width:100%;
+  margin-top:20px;
+  border-collapse:collapse;
+  
+  }
+  
+  
+  th{
+  
+  background:#2980b9;
+  color:white;
+  
+  }
+  
+  
+  td,th{
+  
+  border:1px solid #ccc;
+  padding:10px;
+  text-align:center;
+  
+  }
+  
+  
+  .absent{
+  
+  color:red;
+  font-weight:bold;
+  
+  }
